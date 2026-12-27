@@ -1,3 +1,3 @@
-## Proudction
+# Production
 
-Use the skill [$dokploy](/Users/melvynx/.agents/skills/dokploy/SKILL.md) to handle production issues.
+Use `dokploy-cli` and `dokploy-logs` for production issues.
